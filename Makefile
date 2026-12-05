@@ -1,0 +1,27 @@
+NAME = libft.a
+CC = cc
+CFLAGS = -Wall -Wextra -Werror
+AR = ar
+ARFLAGS = rcs
+RM = rm -f
+OBJECTS = $(SRCS:%.c=%.o)
+SRCS = ft_isalpha.c ft_isdigit.c ft_isalnum.c ft_isascii.c ft_isprint.c
+
+
+all: $(NAME)
+
+$(NAME): $(OBJECTS)
+	@$(AR) $(ARFLAGS) $@ $^
+
+%.o: %.c
+	@$(CC) -c $(CFLAGS) $< -o $@
+
+clean:
+	@$(RM) $(OBJECTS)
+
+fclean: clean
+	@$(RM) $(NAME)
+
+re: fclean all
+
+.PHONY: all clean fclean re
