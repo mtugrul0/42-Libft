@@ -6,7 +6,7 @@
 /*   By: muaydoga <muaydoga@student.42kocaeli.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/06 01:33:55 by muaydoga          #+#    #+#             */
-/*   Updated: 2026/12/06 03:00:36 by muaydoga         ###   ########.fr       */
+/*   Updated: 2026/12/06 17:10:31 by muaydoga         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,11 +29,9 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 		return (ft_memcpy(dest, src, n));
 	else
 	{
-		d = d + (n - 1);
-		s = s + (n - 1);
 		while (n--)
 		{
-			*d-- = *s--;
+			d[n] = s[n];
 		}
 		return (dest);
 	}
