@@ -6,7 +6,7 @@
 /*   By: muaydoga <muaydoga@student.42kocaeli.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 10:39:32 by muaydoga          #+#    #+#             */
-/*   Updated: 2026/12/06 15:28:46 by muaydoga         ###   ########.fr       */
+/*   Updated: 2026/12/06 22:04:08 by muaydoga         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,5 +30,12 @@ int		ft_toupper(int c);
 int		ft_tolower(int c);
 char	*ft_strchr(const char *str, int c);
 char	*ft_strrchr(const char *str, int c);
+int		ft_strncmp(const char *s1, const char *s2, size_t n);
+void	*ft_memchr(const void *s, int c, size_t n);
+int		ft_memcmp(const void *s1, const void *s2, size_t n);
+char	*ft_strnstr(const char *s, const char *find, size_t len);
+int		ft_atoi(const char *str);
+void	*ft_calloc(size_t num, size_t size);
+char	*ft_strdup(const char *s);
 
 #endif
