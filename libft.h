@@ -6,7 +6,7 @@
 /*   By: muaydoga <muaydoga@student.42kocaeli.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 10:39:32 by muaydoga          #+#    #+#             */
-/*   Updated: 2026/12/09 02:23:26 by muaydoga         ###   ########.fr       */
+/*   Updated: 2026/12/13 17:16:50 by muaydoga         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -40,5 +40,6 @@ char	*ft_strdup(const char *s);
 char	*ft_substr(char const *s, unsigned int start, size_t len);
 char	*ft_strjoin(char const *s1, char const *s2);
 char	*ft_strtrim(char const *s1, char const *set);
+char	*ft_itoa(int n);
 
 #endif
