@@ -6,9 +6,11 @@
 /*   By: muaydoga <muaydoga@student.42kocaeli.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/06 14:44:59 by muaydoga          #+#    #+#             */
-/*   Updated: 2026/12/06 15:21:01 by muaydoga         ###   ########.fr       */
+/*   Updated: 2026/12/14 16:45:46 by muaydoga         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 /*
 ** If "c" is a uppercase character, tolower function returns lowercase
