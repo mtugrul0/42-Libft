@@ -6,12 +6,11 @@
 /*   By: muaydoga <muaydoga@student.42kocaeli.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 05:23:45 by muaydoga          #+#    #+#             */
-/*   Updated: 2026/12/14 05:48:08 by muaydoga         ###   ########.fr       */
+/*   Updated: 2026/12/14 17:35:27 by muaydoga         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdlib.h>
 
 t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 {
